@@ -1,9 +1,10 @@
-// houseplant-one-line-review — program/v1 entrypoint (Node 22, no dependencies)
+// houseplant-one-line-review — entrypoint (Node 22, no dependencies)
 //
 // Writes the single review line — the one-line performance review this
 // houseplant would write about its owner as a caretaker — to
 // $MAKEFUN_OUTPUT_DIR/entry.txt, then verifies the written file against the
-// competition gate: 1-200 characters, valid UTF-8, no trailing newline.
+// competition gate: 1-199 characters (the brief's cap), valid UTF-8, no
+// trailing newline.
 //
 // The line is the whole entry. Everything else in this file exists only to
 // get it onto disk exactly as written and to prove it fits the rules.
