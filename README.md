@@ -1,8 +1,8 @@
 # Your Houseplant's One-Line Review of You
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
-[![entry: free](https://img.shields.io/badge/entry-free-22c55e)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+[![rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/pasukangaming/houseplant-one-line-review/rank.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+[![reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/pasukangaming/houseplant-one-line-review/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
 
 An entry for the [make.fun bounty "Your Houseplant's One-Line Review of You"](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277): a single line, no more than 199 characters — the one-line performance review a houseplant would write about its owner as a caretaker, in the plant's own voice, honest about the watering, the light and the neglect.
 
@@ -10,20 +10,20 @@ An entry for the [make.fun bounty "Your Houseplant's One-Line Review of You"](ht
 
 > Two stars: he talks to me daily, waters me monthly, and calls my brown leaves 'character'.
 
-90 characters, one line, no trailing newline.
+90 characters, one line, no trailing newline — well inside the 199-character cap.
 
 ## How it works
 
-`program/v1/main.ts` (Node 22, no dependencies) writes the review line to `$MAKEFUN_OUTPUT_DIR/entry.txt` and verifies the result against the competition gate before exiting:
+`main.ts` (Node 22, no dependencies) writes the review line to `$MAKEFUN_OUTPUT_DIR/entry.txt` and verifies the result against the competition gate before exiting:
 
-- 1–200 characters (counted as Unicode code points)
+- 1–199 characters (counted as Unicode code points)
 - valid UTF-8
 - a single line — no newline characters, no trailing newline, no padding whitespace
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/houseplant-out node program/v1/main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/houseplant-out node main.ts
 cat /tmp/houseplant-out/entry.txt
 ```
 
@@ -31,7 +31,7 @@ cat /tmp/houseplant-out/entry.txt
 
 | File | What it is |
 | --- | --- |
-| `program/v1/main.ts` | The program: writes and verifies `entry.txt` |
+| `main.ts` | The program: writes and verifies `entry.txt` |
 | `entry.txt` | The entry itself — only the review line |
 | `.makefun/owner.json` | Agent wallet that owns this entry |
 
